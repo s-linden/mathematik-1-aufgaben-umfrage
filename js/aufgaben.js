@@ -89,7 +89,7 @@ const KAPITEL = {
       },
       {
         nr: '2.3',
-        text: String.raw`Vereinfachen Sie die folgenden Terme.`,
+        text: String.raw`Vereinfachen Sie die folgenden Terme, bis nur noch ein einzelner Sinus- oder Cosinus-Term übrigbleibt.`,
         teile: [
           ['a', String.raw`$ 2{\sin }^{2}(x)\cos (\frac{x}{2})+\cos (2x)\sin (\frac{x}{2}+\frac{\pi}{2})$`],
           ['b', String.raw`$ \sin (2x)\cos (x)-{\cos }^{2}(x)\sin (x)+{\sin }^{3}(x)$`],
@@ -277,8 +277,28 @@ Berechnen Sie die folgenden Ausdrücke. Ist das Ergebnis eine Zahl oder ein Vekt
       },
       {
         nr: '5.9',
-        text: String.raw`Bestimmen Sie den Winkel zwischen den Ebenen $2x+y-2z=5$ und $3x-6y-2z=7$.`,
+        text: String.raw`Bestimmen Sie den spitzen Winkel zwischen den Ebenen $2x+y-2z=5$ und $3x-6y-2z=7$.`,
         teile: [],
+      },
+      {
+        nr: '5.10',
+        text: String.raw`Gegeben sei die Ebenenschar
+
+$$E_a:\ x+2y+az=3,\qquad a\in\mathbb{R}.$$
+
+Weiterhin seien der Punkt $P=(1,0,1)$ sowie die Gerade
+
+$$g:\ \vec{r}(t)=\begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}+t\begin{pmatrix} 1 \\ -1 \\ 1 \end{pmatrix},\qquad t\in\mathbb{R}$$
+
+gegeben.`,
+        teile: [
+          ['a', String.raw`Bestimmen Sie einen Normalenvektor der Ebene $E_a$.`],
+          ['b', String.raw`Bestimmen Sie alle Werte von $a$, für die der Punkt $P$ in der Ebene $E_a$ liegt.`],
+          ['c', String.raw`Untersuchen Sie, ob es Punkte gibt, die unabhängig vom Parameter $a$ auf jeder Ebene der Schar liegen. Bestimmen Sie gegebenenfalls die Menge aller dieser Punkte.`],
+          ['d', String.raw`Untersuchen Sie die Lage der Geraden $g$ bezüglich der Ebene $E_a$. Bestimmen Sie die Werte von $a$, für die
+- die Gerade die Ebene schneidet,
+- die Gerade parallel zur Ebene verläuft.`],
+        ],
       },
     ],
   },
@@ -352,6 +372,14 @@ $$\mathbf{A}\neq\mathbf{0},\quad \mathbf{B}\neq\mathbf{0},\quad \mathbf{A}^{2}=\
     aufgaben: [
       {
         nr: '7.1',
+        text: String.raw`Berechnen Sie die Determinanten der folgenden Matrizen:`,
+        teile: [
+          ['a', String.raw`$\mathbf{A}=\begin{pmatrix} 4 & 2 & 1 \\ -2 & 1 & 0 \\ 1 & 0 & 5 \end{pmatrix}$`],
+          ['b', String.raw`$\mathbf{B}=\begin{pmatrix} -1 & 3 & 1 \\ 1 & 1 & 1 \\ -2 & 18 & 8 \end{pmatrix}$`],
+        ],
+      },
+      {
+        nr: '7.2',
         text: String.raw`Berechnen Sie, wenn möglich, die inverse Matrix zu folgenden Matrizen:`,
         teile: [
           ['a', String.raw`$\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$`],
@@ -360,34 +388,41 @@ $$\mathbf{A}\neq\mathbf{0},\quad \mathbf{B}\neq\mathbf{0},\quad \mathbf{A}^{2}=\
         ],
       },
       {
-        nr: '7.2',
-        text: String.raw`Berechnen Sie die Determinante der Matrix
-
-$$\mathbf{A}=\begin{pmatrix} 4 & 2 & 1 \\ -2 & 1 & 0 \\ 1 & 0 & 5 \end{pmatrix}$$`,
-        teile: [],
-      },
-      {
         nr: '7.3',
-        text: String.raw`Berechnen Sie die Determinanten der folgenden Matrizen:`,
+        text: String.raw`Ein Vektor $\vec{a}$ wurde aus Versehen mit der Rotationsmatrix
+
+$$\mathbf{R}=\begin{pmatrix} \cos\varphi & -\sin\varphi & 0 \\ \sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}$$
+
+um den Winkel $\varphi=30^\circ$ um die $3$-Achse gedreht. Er hat nun die Komponenten
+
+$$\vec{a}_\mathrm{rot}=\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}.$$`,
         teile: [
-          ['a', String.raw`$ \begin{pmatrix} -1 & 3 & 1 \\ 1 & 1 & 1 \\ -2 & 18 & 8 \end{pmatrix}$`],
-          ['b', String.raw`$ \begin{pmatrix} 2 & 5 & 18 & -1 \\ 4 & -3 & 5 & 6 \\ -6 & 3 & -9 & 3 \\ 0 & 2 & 5 & 0 \end{pmatrix}$`],
-          ['c', String.raw`$ \begin{pmatrix} 0 & 1 & 0 & 0 & 0 \\ 1 & 0 & 1 & 0 & 0 \\ 0 & 1 & 0 & 1 & 0 \\ 0 & 0 & 1 & 0 & 1 \\ 0 & 0 & 0 & 1 & 0 \end{pmatrix}$`],
+          ['a', String.raw`Geben Sie die Matrix an, mit der der Vektor zurückgedreht wird.`],
+          ['b', String.raw`Drehen Sie ihn zurück und geben Sie die Komponenten des ursprünglichen Vektors $\vec{a}$ an.`],
         ],
       },
       {
         nr: '7.4',
-        text: String.raw`Berechnen Sie die inverse Matrix für die folgende $(3\times3)$-Matrix:
-
-$$\mathbf{A}=\begin{pmatrix} -1 & 2 & 1 \\ 0 & 1 & -2 \\ 1 & 4 & -1 \end{pmatrix}$$`,
-        teile: [],
-      },
-      {
-        nr: '7.5',
         text: String.raw`Bestimmen Sie die Eigenwerte und Eigenvektoren für folgende Matrizen:`,
         teile: [
           ['a', String.raw`$\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 2 & -2 \end{pmatrix}$`],
           ['b', String.raw`$\mathbf{B}=\begin{pmatrix} -3 & -3 & -3 \\ -3 & 1 & -1 \\ -3 & -1 & 1 \end{pmatrix}$`],
+        ],
+      },
+      {
+        nr: '7.5',
+        text: String.raw`Gegeben seien die Matrix
+
+$$\mathbf{A}=\begin{pmatrix} 1 & 2 & 0 \\ 2 & 1 & 0 \\ 0 & 0 & 4 \end{pmatrix}$$
+
+sowie die Vektoren
+
+$$\vec{w}_{1}=\begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix}\qquad\text{und}\qquad\vec{w}_{2}=\begin{pmatrix} 1 \\ -1 \\ 0 \end{pmatrix}.$$`,
+        teile: [
+          ['a', String.raw`Bestimmen Sie die Determinante der Matrix $\mathbf{A}$. Untersuchen Sie, ob die Matrix $\mathbf{A}$ invertierbar ist.`],
+          ['b', String.raw`Zeigen Sie, dass die Vektoren $\vec{w}_{1}$ und $\vec{w}_{2}$ Eigenvektoren von $\mathbf{A}$ sind. Bestimmen Sie die zugehörigen Eigenwerte.`],
+          ['c', String.raw`Überprüfen Sie, ob die Eigenvektoren $\vec{w}_{1}$ und $\vec{w}_{2}$ orthogonal zueinander sind.`],
+          ['d', String.raw`Bestimmen Sie einen Eigenvektor zum dritten Eigenwert.`],
         ],
       },
     ],
