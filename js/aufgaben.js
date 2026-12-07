@@ -297,7 +297,9 @@ gegeben.`,
           ['c', String.raw`Untersuchen Sie, ob es Punkte gibt, die unabhängig vom Parameter $a$ auf jeder Ebene der Schar liegen. Bestimmen Sie gegebenenfalls die Menge aller dieser Punkte.`],
           ['d', String.raw`Untersuchen Sie die Lage der Geraden $g$ bezüglich der Ebene $E_a$. Bestimmen Sie die Werte von $a$, für die
 - die Gerade die Ebene schneidet,
-- die Gerade parallel zur Ebene verläuft.`],
+- die Gerade parallel zur Ebene verläuft.
+
+Begründen Sie Ihre Ergebnisse und bestimmen Sie für $a=3$ den Schnittpunkt.`],
         ],
       },
     ],
@@ -368,7 +370,7 @@ $$\mathbf{A}\neq\mathbf{0},\quad \mathbf{B}\neq\mathbf{0},\quad \mathbf{A}^{2}=\
     ],
   },
   '7': {
-    titel: 'Kapitel 7: Anwendungen von Matrizen',
+    titel: 'Kapitel 7: Matrizen als Abbildungen',
     aufgaben: [
       {
         nr: '7.1',
@@ -444,7 +446,9 @@ $$\vec{w}_{1}=\begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix}\qquad\text{und}\qquad\ve
           ['h', String.raw`$\overline{z}_1$, $\overline{z}_2$`],
           ['i', String.raw`$z_1\cdot\overline{z}_1$`],
           ['j', String.raw`$\left|\dfrac{z_1}{z_2}\right|$`],
-          ['k', String.raw`$\arg(z_1)$, $\arg(z_2)$`],
+          ['k', String.raw`$\arg(z_1)$, $\arg(z_2)$
+
+Hierin bezeichnet $\arg(z)$ das Argument $\varphi$ von $z$.`],
         ],
       },
       {
@@ -478,6 +482,28 @@ $$\vec{w}_{1}=\begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix}\qquad\text{und}\qquad\ve
         nr: '8.5',
         text: String.raw`Berechnen Sie die Lösungen der Gleichung $z^3=-2\mathrm{i}$.`,
         teile: [],
+      },
+      {
+        nr: '8.6',
+        text: String.raw``,
+        teile: [
+          ['a', String.raw`Gegeben seien die komplexen Zahlen
+
+$$z_1=\frac{1+3\mathrm{i}}{1+\mathrm{i}}\qquad\text{und}\qquad z_2=(2-\mathrm{i})\cdot(1+3\mathrm{i}).$$
+
+(i) Bestimmen Sie die Normalform von $z_1$ und $z_2$.
+
+(ii) Zeichnen Sie $z_1$ und $z_2$ in die Gaußsche Zahlenebene ein.
+
+(iii) Entscheiden Sie ohne weitere Rechnung, welche der beiden Zahlen den größeren Betrag hat. Begründen Sie Ihre Antwort.`],
+          ['b', String.raw`Gegeben sei die komplexe Zahl
+
+$$z_3=\frac{\sqrt{2}}{2}+\frac{\sqrt{2}}{2}\,\mathrm{i}.$$
+
+(i) Geben Sie $z_3$ in Exponentialform $r\,\mathrm{e}^{\mathrm{i}\varphi}$ mit $\varphi\in[0,2\pi)$ an.
+
+(ii) Berechnen Sie $ {z_3}^{4}$.`],
+        ],
       },
     ],
   },
@@ -706,8 +732,8 @@ $$\vec{w}_{1}=\begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix}\qquad\text{und}\qquad\ve
           ['f', String.raw`$ \int\frac{1}{\cos^2x}\,dx$`],
           ['g', String.raw`$ \int x\left(3x^2+4x\right)dx$`],
           ['h', String.raw`$ \int(x-1)(x^2-4)\,dx$`],
-          ['i', String.raw`$ \int e^x\,dx$`],
-          ['j', String.raw`$ \int e^{-2x}\,dx$`],
+          ['i', String.raw`$ \int \mathrm{e}^x\,dx$`],
+          ['j', String.raw`$ \int \mathrm{e}^{-2x}\,dx$`],
           ['k', String.raw`$ \int a^x\,dx$ mit $a\in\mathbb{R}^{+}\setminus\{1\}$`],
         ],
       },
@@ -723,7 +749,7 @@ $$\vec{w}_{1}=\begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix}\qquad\text{und}\qquad\ve
           ['f', String.raw`$ \int\frac{1}{2(5-3x)^2}\,dx$`],
           ['g', String.raw`$ \int\sqrt{1+x}\,dx$`],
           ['h', String.raw`$ \int\frac{x}{\sqrt{x^2+1}}\,dx$`],
-          ['i', String.raw`$ \int e^x\sqrt{1+e^x}\,dx$`],
+          ['i', String.raw`$ \int \mathrm{e}^x\sqrt{1+\mathrm{e}^x}\,dx$`],
           ['j', String.raw`$ \int a^x\sqrt{1+a^x}\,dx$ mit $a\in\mathbb{R}^{+}\setminus\{1\}$`],
         ],
       },

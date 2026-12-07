@@ -2,7 +2,7 @@
 import re, sys, pathlib
 
 skript, ziel = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
-TEIL = re.compile(r"^([a-z])\)\s+(.*)$", re.S)
+TEIL = re.compile(r"^(?:\*\*)?([a-z])\)(?:\*\*)?\s+(.*)$", re.S)
 
 def clean(s):
     s = s.replace("\\displaystyle", "")
@@ -34,6 +34,9 @@ for k in range(1, 13):
                 continue                      # Hinweise/Tipps weglassen
             elif not nach_teilen:
                 text.append(clean(p))
+            else:                             # weitere Absätze gehören zur letzten Teilaufgabe
+                x, s = teile[-1]
+                teile[-1] = (x, s + "\n\n" + clean(p))
         aufgaben.append((m.group(2), "\n\n".join(text), teile))
     kapitel.append((nr, f"Kapitel {nr}: {name}", aufgaben))
 
