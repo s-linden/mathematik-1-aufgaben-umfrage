@@ -24,7 +24,7 @@ python3 werkzeuge/aufgaben-aus-skript.py "../../04 WS26:27/99 Skript/mathematik-
 
 Einzelne Aufgaben kann man auch direkt in `js/aufgaben.js` anpassen. Das wird beim nächsten Neuerzeugen aber überschrieben.
 
-Zusätzlich gibt es Umfragen über mehrere Kapitel, derzeit „Kapitel 6 und 7“. Sie stehen in der Auswahl nach Kapitel 12 und werden in `werkzeuge/aufgaben-aus-skript.py` unter `KOMBINATIONEN` festgelegt.
+Zusätzlich gibt es Umfragen über mehrere Kapitel, derzeit „Kapitel 6 und 7“. Sie stehen in der Auswahl direkt nach ihrem letzten Kapitel und werden in `werkzeuge/aufgaben-aus-skript.py` unter `KOMBINATIONEN` festgelegt.
 Übungen ohne Teilaufgaben (`teile: []`) lassen sich nur als Ganzes wählen.
 
 ## Ausprobieren ohne Einrichtung (Demo-Modus)

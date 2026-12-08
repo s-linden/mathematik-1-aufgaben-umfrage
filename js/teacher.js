@@ -10,7 +10,11 @@
   let showResults = false;
   let unsubscribe = [];
 
-  for (const [id, k] of Object.entries(KAPITEL)) {
+  // Kombinierte Umfragen wie „6+7“ stehen direkt nach ihrem letzten Kapitel.
+  const letztes = (id) => Math.max(...id.split('+').map(Number));
+  const reihenfolge = Object.entries(KAPITEL)
+    .sort(([a], [b]) => letztes(a) - letztes(b) || a.length - b.length);
+  for (const [id, k] of reihenfolge) {
     $('kapitel').add(new Option(k.titel, id));
   }
 
