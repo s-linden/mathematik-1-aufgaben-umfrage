@@ -772,4 +772,124 @@ $$\int_{-a}^{a}f(x)\,dx=\begin{cases}0 & \text{falls } f \text{ ungerade ist,}\\
       },
     ],
   },
+  '6+7': {
+    titel: 'Kapitel 6 und 7: Matrizenrechnung, Matrizen als Abbildungen',
+    aufgaben: [
+      {
+        nr: '6.1',
+        text: String.raw`Gegeben seien die Matrizen
+
+$$\mathbf{A}=\begin{pmatrix} 1 & 0 & 1 \\ 2 & 1 & 2 \end{pmatrix}\qquad \mathbf{B}=\begin{pmatrix} 0 & 1 \\ 1 & 0 \\ 0 & 1 \end{pmatrix}\qquad \mathbf{C}=\begin{pmatrix} 2 & 1 \\ -1 & 2 \end{pmatrix}$$
+
+Berechnen Sie die folgenden Matrizen, wenn möglich:
+
+$$\mathbf{A}\cdot\mathbf{B},\quad \mathbf{B}\cdot\mathbf{A},\quad \mathbf{B}\cdot\mathbf{C},\quad \mathbf{C}\cdot\mathbf{B},\quad \mathbf{C}\cdot\mathbf{A},\quad \mathbf{A}\cdot\mathbf{C}.$$`,
+        teile: [],
+      },
+      {
+        nr: '6.2',
+        text: String.raw`Gegeben seien die Matrizen
+
+$$\mathbf{A}=\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}\qquad \mathbf{B}=\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$$`,
+        teile: [
+          ['a', String.raw`Berechnen Sie $(\mathbf{A}+\mathbf{B})^{2}$ und $\mathbf{A}^{2}+2\mathbf{A}\cdot\mathbf{B}+\mathbf{B}^{2}$.`],
+          ['b', String.raw`Berechnen Sie $(\mathbf{A}+\mathbf{B})\cdot(\mathbf{A}-\mathbf{B})$ und $\mathbf{A}^{2}-\mathbf{B}^{2}$.`],
+        ],
+      },
+      {
+        nr: '6.3',
+        text: String.raw`Wiederholen Sie Aufgabe 6.2 nun mit diesen Matrizen:
+
+$$\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 5 & 2 \end{pmatrix}\qquad \mathbf{B}=\begin{pmatrix} 2 & -2 \\ -5 & 1 \end{pmatrix}$$
+
+Können Sie die Unterschiede erklären?`,
+        teile: [],
+      },
+      {
+        nr: '6.4',
+        text: String.raw`Sei $\mathbf{A}$ eine quadratische Matrix.`,
+        teile: [
+          ['a', String.raw`Ist $\mathbf{A}\cdot{\mathbf{A}}^{T}$ eine symmetrische Matrix? Wenn ja, warum?`],
+          ['b', String.raw`Ist $ {\mathbf{A}}^{T}\cdot\mathbf{A}$ eine symmetrische Matrix?`],
+          ['c', String.raw`Gilt $\mathbf{A}\cdot{\mathbf{A}}^{T}={\mathbf{A}}^{T}\cdot\mathbf{A}$?`],
+          ['d', String.raw`Testen Sie Ihre Antworten mit $\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 1 & 0 \end{pmatrix}$.`],
+        ],
+      },
+      {
+        nr: '6.5',
+        text: String.raw`Zerlegen Sie die Matrix
+
+$$\mathbf{A}=\begin{pmatrix} 1 & 3 & 2 \\ 2 & -1 & 0 \\ 1 & 4 & 1 \end{pmatrix}$$
+
+in ihren symmetrischen und antisymmetrischen Anteil.`,
+        teile: [],
+      },
+      {
+        nr: '6.6',
+        text: String.raw`Gegeben seien Matrizen mit folgender Struktur:
+
+$$\mathbf{A}=h\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}\qquad \mathbf{B}=\begin{pmatrix} k & -l & -l \\ -l & m & m \\ -l & m & m \end{pmatrix}$$
+
+Bestimmen Sie die Werte der Parameter $h$, $k$, $l$ und $m$ so, dass gilt
+
+$$\mathbf{A}\neq\mathbf{0},\quad \mathbf{B}\neq\mathbf{0},\quad \mathbf{A}^{2}=\mathbf{A},\quad \mathbf{B}^{2}=\mathbf{B},\quad \mathbf{A}\cdot\mathbf{B}=\mathbf{0}.$$`,
+        teile: [],
+      },
+      {
+        nr: '7.1',
+        text: String.raw`Berechnen Sie die Determinanten der folgenden Matrizen:`,
+        teile: [
+          ['a', String.raw`$\mathbf{A}=\begin{pmatrix} 4 & 2 & 1 \\ -2 & 1 & 0 \\ 1 & 0 & 5 \end{pmatrix}$`],
+          ['b', String.raw`$\mathbf{B}=\begin{pmatrix} -1 & 3 & 1 \\ 1 & 1 & 1 \\ -2 & 18 & 8 \end{pmatrix}$`],
+        ],
+      },
+      {
+        nr: '7.2',
+        text: String.raw`Berechnen Sie, wenn möglich, die inverse Matrix zu folgenden Matrizen:`,
+        teile: [
+          ['a', String.raw`$\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$`],
+          ['b', String.raw`$\mathbf{B}=\begin{pmatrix} 2 & 3 \\ -1 & -2 \end{pmatrix}$`],
+          ['c', String.raw`$\mathbf{C}=\begin{pmatrix} 3 & 3 \\ -1 & -1 \end{pmatrix}$`],
+        ],
+      },
+      {
+        nr: '7.3',
+        text: String.raw`Ein Vektor $\vec{a}$ wurde aus Versehen mit der Rotationsmatrix
+
+$$\mathbf{R}=\begin{pmatrix} \cos\varphi & -\sin\varphi & 0 \\ \sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}$$
+
+um den Winkel $\varphi=30^\circ$ um die $3$-Achse gedreht. Er hat nun die Komponenten
+
+$$\vec{a}_\mathrm{rot}=\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}.$$`,
+        teile: [
+          ['a', String.raw`Geben Sie die Matrix an, mit der der Vektor zurückgedreht wird.`],
+          ['b', String.raw`Drehen Sie ihn zurück und geben Sie die Komponenten des ursprünglichen Vektors $\vec{a}$ an.`],
+        ],
+      },
+      {
+        nr: '7.4',
+        text: String.raw`Bestimmen Sie die Eigenwerte und Eigenvektoren für folgende Matrizen:`,
+        teile: [
+          ['a', String.raw`$\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 2 & -2 \end{pmatrix}$`],
+          ['b', String.raw`$\mathbf{B}=\begin{pmatrix} -3 & -3 & -3 \\ -3 & 1 & -1 \\ -3 & -1 & 1 \end{pmatrix}$`],
+        ],
+      },
+      {
+        nr: '7.5',
+        text: String.raw`Gegeben seien die Matrix
+
+$$\mathbf{A}=\begin{pmatrix} 1 & 2 & 0 \\ 2 & 1 & 0 \\ 0 & 0 & 4 \end{pmatrix}$$
+
+sowie die Vektoren
+
+$$\vec{w}_{1}=\begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix}\qquad\text{und}\qquad\vec{w}_{2}=\begin{pmatrix} 1 \\ -1 \\ 0 \end{pmatrix}.$$`,
+        teile: [
+          ['a', String.raw`Bestimmen Sie die Determinante der Matrix $\mathbf{A}$. Untersuchen Sie, ob die Matrix $\mathbf{A}$ invertierbar ist.`],
+          ['b', String.raw`Zeigen Sie, dass die Vektoren $\vec{w}_{1}$ und $\vec{w}_{2}$ Eigenvektoren von $\mathbf{A}$ sind. Bestimmen Sie die zugehörigen Eigenwerte.`],
+          ['c', String.raw`Überprüfen Sie, ob die Eigenvektoren $\vec{w}_{1}$ und $\vec{w}_{2}$ orthogonal zueinander sind.`],
+          ['d', String.raw`Bestimmen Sie einen Eigenvektor zum dritten Eigenwert.`],
+        ],
+      },
+    ],
+  },
 };

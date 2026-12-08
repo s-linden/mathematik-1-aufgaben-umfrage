@@ -40,6 +40,13 @@ for k in range(1, 13):
         aufgaben.append((m.group(2), "\n\n".join(text), teile))
     kapitel.append((nr, f"Kapitel {nr}: {name}", aufgaben))
 
+# Zusätzliche Umfragen über mehrere Kapitel (erscheinen in der Auswahl nach den einzelnen Kapiteln).
+KOMBINATIONEN = [["6", "7"]]
+for nummern in KOMBINATIONEN:
+    teil = [k for k in kapitel if k[0] in nummern]
+    namen = ", ".join(t.split(": ", 1)[1] for _, t, _ in teil)
+    kapitel.append(("+".join(nummern), f"Kapitel {' und '.join(nummern)}: {namen}", [a for _, _, au in teil for a in au]))
+
 zeilen = [
     "// Übungsaufgaben je Kapitel (aus dem Skript „Mathematik 1 – Grundlagen“, Übungen zum Selbststudium).",
     "// Automatisch erzeugt aus den Dateien chapterXX/chapterXX_sec07.md; Hinweise und Lösungen sind weggelassen.",
